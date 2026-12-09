@@ -1,116 +1,34 @@
-League of Knowledge – Privacy Policy
-Last updated: December 9, 2026
-
-
-1. Introduction
-This Privacy Policy explains how League of Knowledge (LOK) handles user information.
-
-2. Locally Stored Data
-The application stores the following information locally on your device:
-
-Player display name and avatar
-
-Randomly generated local profile identifier
-
-Game preferences and settings
-
-Club selection and career progression
-
-Match results and statistics
-
-Virtual coins and game boosters
-
-Daily rewards and mission progress
-
-Quiz answers, votes and error reports
-
-This information is used to provide game functionality and save your progress. It is not transmitted to a developer-operated server.
-
-3. Internet Access and Third-Party Services
-The application uses timezone.io to obtain accurate UTC time for daily rewards and missions.
-
-This service may process your IP address and technical connection information. Your player profile and gameplay records are not included in these requests.
-
-Third-party privacy policy:
-https://www.timezone.io/legal/privacy
-
-4. Advertising, Analytics and Purchases
-The current version does not contain live advertisements, real-money in-app purchases or active analytics and diagnostic data collection services.
-
-The application does not sell personal information.
-
-5. Accounts and Authentication
-The application does not require an online account, email address, password or social media login.
-
-6. Data Security, Retention and Deletion
-Game data is stored in the application's local storage. External time service requests are transmitted using HTTPS.
-
-Local data is retained until it is removed by the user.
-
-You can delete your locally stored game data through:
-
-Android Settings → Apps → League of Knowledge → Storage → Clear Data.
-
-Depending on your Android backup settings, some game data may be restored after reinstalling the application.
-
-Technical information processed by third-party services is subject to their respective retention and deletion policies.
-
-7. Privacy Rights
-Depending on applicable law, you may have rights regarding access, correction, deletion and restriction of your personal information.
-
-You may contact the developer regarding privacy-related requests.
-
-8. Changes to This Policy
-This Privacy Policy may be updated when application features or data processing practices change.
-
-9. Contact
-For privacy-related questions, please contact:
-
-Developer:  Sefa Acarsoy
-Contact: sefaacarsoy@hotmail.com
-
-
--------------------------------------------------------
-
 League of Knowledge – Gizlilik Politikası
 Son güncelleme: 9 Aralık 2026
-
+Geliştirici: Sefa Acarsoy
+İletişim: sefaacarsoy@hotmail.com
 
 1. Giriş
-Bu gizlilik politikası, League of Knowledge (LOK) uygulamasının kullanıcı bilgilerini nasıl işlediğini açıklamaktadır.
+Bu gizlilik politikası, League of Knowledge uygulamasının kullanıcı bilgilerini nasıl işlediğini açıklamaktadır.
 
 2. Cihazda Saklanan Veriler
 Uygulama aşağıdaki bilgileri cihazınızda yerel olarak saklar:
-
 Oyuncu adı ve avatarı
-
 Rastgele oluşturulan yerel profil kimliği
-
 Oyun tercihleri ve ayarları
-
 Kulüp seçimi ve kariyer ilerlemesi
-
 Maç sonuçları ve istatistikler
-
 Sanal coin ve jokerler
-
 Günlük ödüller ve görev ilerlemesi
-
 Soru yanıtları, oylar ve hata bildirimleri
-
 Bu bilgiler oyun işlevlerinin sağlanması ve ilerlemenin kaydedilmesi amacıyla kullanılır. Geliştirici tarafından işletilen bir sunucuya gönderilmez.
 
 3. İnternet Erişimi ve Üçüncü Taraf Hizmetleri
 Uygulama, günlük ödüller ve görevler için doğru UTC saatini öğrenmek amacıyla timezone.io hizmetini kullanır.
-
 Bu hizmet IP adresinizi ve teknik bağlantı bilgilerinizi işleyebilir. Oyuncu profiliniz ve oyun kayıtlarınız bu isteklere dahil edilmez.
-
 Üçüncü taraf gizlilik politikası:
 https://www.timezone.io/legal/privacy
 
 4. Reklamlar, Analiz ve Satın Alma İşlemleri
-Mevcut sürüm canlı reklam, gerçek parayla uygulama içi satın alma veya aktif analiz ve tanılama veri toplama hizmetleri içermez.
-
+Kullanım ölçümü varsayılan olarak kapalıdır. İlk izin ekranında veya Ayarlar’da izin verdiğinizde PostHog’a rastgele ölçüm kimliği, kullanılan ekranlar, mağaza seçimleri, coin ile joker alımları, joker kullanımı ve soru kimliğiyle doğru, yanlış veya süre doldu sonucu gönderilebilir. İsim, e-posta, kayıt dosyası ve serbest metin gönderilmez. HTTPS bağlantısı nedeniyle PostHog IP adresini teknik olarak işleyebilir; konum türetme kapalıdır. Tercihinizi Ayarlar’dan geri çekebilirsiniz. PostHog gizlilik politikası: https://posthog.com/privacy
+Kullanım ölçümü raporları yalnızca yetkili proje ekibine açıktır. Kullanım ölçümünü kapatmanız yeni olay gönderimini durdurur. Daha önce gönderilen verilerle ilgili talepler için geliştiriciye ulaşabilirsiniz.
+Gizlilik Tercihleri açıldığında Google User Messaging Platform (UMP), geçerli gizlilik seçeneklerini almak ve seçiminizi uygulamak için Google’a bağlanabilir. Google, IP adresi, teknik cihaz bilgileri ve gizlilik tercihlerini bu amaçlarla işleyebilir. Reklam varsa seçenekler bölgeye göre değişebilir. Google gizlilik politikası: https://policies.google.com/privacy
+Android geliştirme derlemelerinde isteğe bağlı Google test reklamı bulunabilir. Bu test, reklam isteği ve gösterimle ilgili teknik bilgilerin Google tarafından işlenmesine yol açabilir ve hesabınıza ödül yazmaz. Kapalı testin normal sürümünde canlı reklam ve gerçek parayla satın alma bu aşamada kullanılmaz.
 Uygulama kişisel bilgileri satmaz.
 
 5. Hesaplar ve Kimlik Doğrulama
@@ -118,20 +36,14 @@ Uygulama çevrimiçi hesap, e-posta adresi, şifre veya sosyal medya hesabıyla 
 
 6. Veri Güvenliği, Saklama ve Silme
 Oyun verileri uygulamanın yerel depolama alanında saklanır. Harici saat hizmetine yapılan istekler HTTPS üzerinden gerçekleştirilir.
-
 Yerel veriler kullanıcı tarafından silinene kadar saklanır.
-
 Yerel oyun verilerinizi aşağıdaki adımları izleyerek silebilirsiniz:
-
 Android Ayarları → Uygulamalar → League of Knowledge → Depolama → Verileri Temizle.
-
 Android yedekleme ayarlarınıza bağlı olarak bazı oyun verileri uygulamanın yeniden yüklenmesi sırasında geri getirilebilir.
-
 Üçüncü taraf hizmetleri tarafından işlenen teknik bilgiler, ilgili hizmetlerin veri saklama ve silme politikalarına tabidir.
 
 7. Gizlilik Hakları
 Geçerli mevzuat kapsamında kişisel bilgilerinize erişme, bunları düzeltme, silme ve işlenmesini kısıtlama haklarına sahip olabilirsiniz.
-
 Gizlilikle ilgili talepleriniz için geliştiriciyle iletişime geçebilirsiniz.
 
 8. Politika Değişiklikleri
@@ -139,6 +51,61 @@ Uygulama özellikleri veya veri işleme uygulamaları değiştiğinde bu gizlili
 
 9. İletişim
 Gizlilikle ilgili sorularınız için:
+sefaacarsoy@hotmail.com
 
-Geliştirici: Sefa Acarsoy
-İletişim: sefaacarsoy@hotmail.com
+-------------------------------------------------------
+
+League of Knowledge – Privacy Policy
+Last updated: December 9, 2026
+Developer:  Sefa Acarsoy
+Contact: sefaacarsoy@hotmail.com
+
+1. Introduction
+This Privacy Policy explains how League of Knowledge handles user information.
+
+2. Locally Stored Data
+The application stores the following information locally on your device:
+Player display name and avatar
+Randomly generated local profile identifier
+Game preferences and settings
+Club selection and career progression
+Match results and statistics
+Virtual coins and game boosters
+Daily rewards and mission progress
+Quiz answers, votes and error reports
+This information is used to provide game functionality and save your progress. It is not transmitted to a developer-operated server.
+
+3. Internet Access and Third-Party Services
+The application uses timezone.io to obtain accurate UTC time for daily rewards and missions.
+This service may process your IP address and technical connection information. Your player profile and gameplay records are not included in these requests.
+Third-party privacy policy:
+https://www.timezone.io/legal/privacy
+
+4. Advertising, Analytics and Purchases
+Usage analytics is off by default. If you allow it in the initial prompt or in Settings, PostHog may receive a random analytics identifier, screens used, store actions, coin purchases of lifelines, lifeline usage, and question IDs with correct, incorrect or timeout outcomes. Name, email, save files and free text are not sent. PostHog may process the IP address for the HTTPS connection; geographic enrichment is disabled. You can withdraw your preference in Settings. PostHog privacy policy: https://posthog.com/privacy
+Usage analytics reports are accessible to authorized project staff only. Turning usage analytics off stops new event transmission. Contact the developer about events previously sent.
+When you open Privacy Choices, Google User Messaging Platform (UMP) may connect to Google to retrieve applicable choices and apply your selection. Google may process your IP address, technical device information and privacy preferences for those purposes. Advertising choices may vary by region. Google privacy policy: https://policies.google.com/privacy
+Android development builds may offer an optional Google test ad. This may involve Google processing technical ad request and display information, and the test does not credit your account. The regular closed-test build does not currently use live ads or real-money purchases.
+The application does not sell personal information.
+
+5. Accounts and Authentication
+The application does not require an online account, email address, password or social media login.
+
+6. Data Security, Retention and Deletion
+Game data is stored in the application's local storage. External time service requests are transmitted using HTTPS.
+Local data is retained until it is removed by the user.
+You can delete your locally stored game data through:
+Android Settings → Apps → League of Knowledge → Storage → Clear Data.
+Depending on your Android backup settings, some game data may be restored after reinstalling the application.
+Technical information processed by third-party services is subject to their respective retention and deletion policies.
+
+7. Privacy Rights
+Depending on applicable law, you may have rights regarding access, correction, deletion and restriction of your personal information.
+You may contact the developer regarding privacy-related requests.
+
+8. Changes to This Policy
+This Privacy Policy may be updated when application features or data processing practices change.
+
+9. Contact
+For privacy-related questions, please contact:
+sefaacarsoy@hotmail.com
